@@ -41,6 +41,12 @@ I proposed one Active Directory forest and domain with a Hyper-V host at each of
 - **Courier website** · Developed a website mockup for the Healing Hands Medical Courier concept.
 - **Conveyor flow** · Documented how mixed-size packages can catch at a transfer point. Proposed a redesign for engineering and safety review. A future evaluation would compare jams per 1,000 packages and manual interventions under similar loads.
 
+## Hardware and business projects
+
+- **Shared desktop build** · Planned a workstation for two users and documented the parts and upgrade options.
+- **VendoMora** · Designed marketplace branding and a flyer with a QR code connecting print materials to the online storefront.
+- **GraceNova Global** · Prepared a family business plan exploring digital products and services.
+
 ## Earlier programming projects
 
 [Git Guessing Game](https://github.com/gwpeace/Git-GuessingGame-Projects) · [CS50 Pong](https://github.com/gwpeace/CS50Pong)
